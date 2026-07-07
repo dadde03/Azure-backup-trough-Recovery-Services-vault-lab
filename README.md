@@ -1,0 +1,1 @@
+Built a hands-on Azure backup and restore lab using a VM, Log Analytics workspace, virtual network, and Recovery Services vault. Practiced backup enablement, recovery point validation, restore testing, and troubleshooting of overlapping backup jobs and post-restore NSG/subnet connectivity issues.
