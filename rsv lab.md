@@ -124,7 +124,7 @@ Third, the symptom changed the direction of analysis. A timeout points more stro
 
 The final clue was that the restored VM was healthy enough to exist, but unreachable until the subnet received the correct NSG association. Once that was corrected, access worked without needing to treat the key as the primary problem.
 
-#### AZ-104 takeaway
+#### takeaway
 
 When a restored VM is unreachable, do not jump straight to credentials. Validate the problem in layers:
 
@@ -172,18 +172,3 @@ The lab ended successfully with:
 - A restore operation started and validated far enough to confirm practical recoverability.
 - A restored VM made accessible after resolving the NSG/subnet issue.
 
-## Why this project is useful for AZ-104
-
-This lab is useful because it goes beyond a clean tutorial flow. It includes the real admin work that AZ-104 expects: understanding service scope, enabling protection properly, interpreting backup behavior, validating recovery, and troubleshooting network access after restore.
-
-## Suggested repo placement
-
-This document fits well in one of these locations:
-
-- `projects/az104-monitoring-backup-lab.md`
-- `labs/azure-backup-restore-lab.md`
-- `README.md` section under an AZ-104 projects folder
-
-## Short summary for the repo README
-
-Built a hands-on Azure backup and restore lab using a VM, Log Analytics workspace, virtual network, and Recovery Services vault. Practiced backup enablement, recovery point validation, restore testing, and troubleshooting of overlapping backup jobs and post-restore NSG/subnet connectivity issues.
